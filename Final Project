@@ -1,0 +1,13 @@
+import imageio
+
+filenames = ['team-pic1.png', 'team-pic2.png']
+images = []
+
+print("Program started")
+
+for filename in filenames:
+    images.append(imageio.imread(filename))
+
+print("Images loaded:", len(images))
+
+imageio.mimsave('team.gif', images, duration=500, loop=0)
